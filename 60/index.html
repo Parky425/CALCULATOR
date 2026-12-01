@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11131a">
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="calculator" aria-label="Калькулятор">
+      <header class="calculator__header">
+        <p class="calculator__eyebrow">ПРОСТОЙ КАЛЬКУЛЯТОР</p>
+        <h1>Калькулятор</h1>
+      </header>
+
+      <section class="display" aria-live="polite" aria-atomic="true">
+        <p class="display__expression" id="expression">0</p>
+        <output class="display__result" id="result">0</output>
+      </section>
+
+      <section class="keypad" aria-label="Кнопки калькулятора">
+        <button class="key key--utility" type="button" data-action="clear">C</button>
+        <button class="key key--utility" type="button" data-action="backspace" aria-label="Удалить последний символ">⌫</button>
+        <button class="key key--operator" type="button" data-value="/">÷</button>
+        <button class="key key--operator" type="button" data-value="*">×</button>
+
+        <button class="key" type="button" data-value="7">7</button>
+        <button class="key" type="button" data-value="8">8</button>
+        <button class="key" type="button" data-value="9">9</button>
+        <button class="key key--operator" type="button" data-value="-">−</button>
+
+        <button class="key" type="button" data-value="4">4</button>
+        <button class="key" type="button" data-value="5">5</button>
+        <button class="key" type="button" data-value="6">6</button>
+        <button class="key key--operator" type="button" data-value="+">+</button>
+
+        <button class="key" type="button" data-value="1">1</button>
+        <button class="key" type="button" data-value="2">2</button>
+        <button class="key" type="button" data-value="3">3</button>
+        <button class="key key--equals" type="button" data-action="equals">=</button>
+
+        <button class="key key--zero" type="button" data-value="0">0</button>
+      </section>
+    </main>
+  </body>
+</html>
